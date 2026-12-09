@@ -21,8 +21,6 @@ Each repo is a full writeup with the evidence it rests on, not a summary.
 - **[Data Exfiltration Detection](https://github.com/anshabib80-source/Data-Exfiltration-Detection)**: DNS, FTP, HTTP and ICMP exfiltration, and the network indicators that separate each one from normal traffic.
 - **[MITM Attack Analysis](https://github.com/anshabib80-source/MITM-Attack-Analysis-)**: ARP and DNS spoofing, and what TLS traffic looks like from the defender's side.
 
-Detection content written from these investigations is in **[detection-rules](https://github.com/anshabib80-source/detection-rules)**: a Sigma rule and the equivalent Splunk search for the certutil URL cache download step in the Tempest case, marked untested until I run it.
-
 ## Training
 
 - **Fortinet Academy, FortiOS 7.6 Administrator** (FTAO cohort Forti-Tanta-6-2026, Jun to Oct 2026). Course badge: [Credly badge](https://www.credly.com/go/vrZSw6sHyhUtWGVlrN112A). Hands-on labs on SD-WAN, high availability, and diagnostics and performance.
